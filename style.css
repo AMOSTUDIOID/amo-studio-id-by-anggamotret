@@ -39,11 +39,12 @@ body {
 }
 
 .cover-1 {
-  background: #0a0a0a url('images/img-1.jpeg') center/cover no-repeat;
+  background: #0a0a0a url('img-1.jpeg') center/cover no-repeat;
 }
 
 .cover-2 {
-  background: #111111 url('images/img-2.jpeg') center/cover no-repeat;
+  background: #111111 url('
+    img-2.jpeg') center/cover no-repeat;
 }
 
 .scroll-down-pill {
