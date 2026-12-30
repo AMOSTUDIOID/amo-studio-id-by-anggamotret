@@ -2,7 +2,7 @@ const catalogData = [
   {
     id: "engagement",
     title: "ENGAGEMENT PRICELIST",
-    images: ["images/img-4.jpeg", "images/img-5.jpeg"],
+    images: ["img-4.jpeg", "img-5.jpeg"],
     packages: [
       {
         name: "SILVER",
@@ -24,7 +24,7 @@ const catalogData = [
   {
     id: "prewed-indoor",
     title: "PREWEDDING INDOOR",
-    images: ["images/img-6.jpeg", "images/img-7.jpeg"],
+    images: ["img-6.jpeg", "img-7.jpeg"],
     packages: [
       {
         name: "PREWED 1",
@@ -46,7 +46,7 @@ const catalogData = [
   {
     id: "prewed-outdoor",
     title: "PREWEDDING OUTDOOR",
-    images: ["images/img-8.jpeg", "images/img-9.jpeg"],
+    images: ["img-8.jpeg", "img-9.jpeg"],
     packages: [
       {
         name: "OUTDOOR 1",
@@ -68,7 +68,7 @@ const catalogData = [
   {
     id: "prewed-special",
     title: "SPECIAL PREWEDDING (INDOOR & OUTDOOR)",
-    images: ["images/img-10.jpeg"],
+    images: ["img-10.jpeg"],
     packages: [
       {
         name: "SPECIAL PACKAGE",
@@ -88,7 +88,7 @@ const catalogData = [
   {
     id: "couple",
     title: "COUPLE PRICELIST",
-    images: ["images/img-11.jpeg"],
+    images: ["img-11.jpeg"],
     packages: [
       {
         name: "COUPLE 1",
@@ -105,7 +105,7 @@ const catalogData = [
   {
     id: "maternity",
     title: "MATERNITY STUDIO",
-    images: ["images/img-12.jpeg", "images/img-13.jpeg"],
+    images: ["img-12.jpeg", "img-13.jpeg"],
     packages: [
       {
         name: "PAKET A",
@@ -132,7 +132,7 @@ const catalogData = [
   {
     id: "birthday",
     title: "BIRTHDAY PRICELIST",
-    images: ["images/img-14.jpeg", "images/img-15.jpeg"],
+    images: ["img-14.jpeg", "img-15.jpeg"],
     packages: [
       {
         name: "BIRTHDAY 1",
@@ -156,7 +156,7 @@ catalogData.push(
   {
     id: "personal",
     title: "PERSONAL PRICELIST",
-    images: ["images/img-16.jpeg", "images/img-17.jpeg", "images/img-18.jpeg"],
+    images: ["img-16.jpeg", "img-17.jpeg", "img-18.jpeg"],
     packages: [
       {
         name: "PERSONAL 1",
@@ -193,7 +193,7 @@ catalogData.push(
   {
     id: "group",
     title: "GROUP PRICELIST",
-    images: ["images/img-19.jpeg"],
+    images: ["img-19.jpeg"],
     packages: [
       {
         name: "SERU 1",
@@ -220,7 +220,7 @@ catalogData.push(
   {
     id: "graduation-indoor",
     title: "GRADUATION INDOOR",
-    images: ["images/img-20.jpeg", "images/img-21.jpeg"],
+    images: ["img-20.jpeg", "img-21.jpeg"],
     packages: [
       {
         name: "TOGA 1",
@@ -247,7 +247,7 @@ catalogData.push(
   {
     id: "graduation-outdoor",
     title: "GRADUATION OUTDOOR",
-    images: ["images/img-22.jpeg", "images/img-23.jpeg", "images/img-24.jpeg", "images/img-25.jpeg"],
+    images: ["img-22.jpeg", "img-23.jpeg", "img-24.jpeg", "img-25.jpeg"],
     packages: [
       {
         name: "PERSONAL TOGA 1",
@@ -294,7 +294,7 @@ catalogData.push(
   {
     id: "family",
     title: "FAMILY PRICELIST",
-    images: ["images/img-26.jpeg"],
+    images: ["img-26.jpeg"],
     packages: [
       {
         name: "SMALL",
@@ -331,7 +331,7 @@ catalogData.push(
   {
     id: "event",
     title: "DOKUMENTASI ACARA",
-    images: ["images/img-27.jpeg"],
+    images: ["img-27.jpeg"],
     packages: [
       {
         name: "SIMPLE",
@@ -354,28 +354,28 @@ catalogData.push(
     id: "contoh-background",
     title: "CONTOH BACKGROUND STUDIO",
     images: [
-      "images/contoh-1.jpeg", "images/contoh-2.jpeg", "images/contoh-3.jpeg",
-      "images/contoh-4.jpeg", "images/contoh-5.jpeg", "images/contoh-6.jpeg",
-      "images/contoh-7.jpeg", "images/contoh-8.jpeg", "images/contoh-9.jpeg",
-      "images/contoh-10.jpeg", "images/contoh-11.jpeg"
+      "contoh-1.jpeg", "contoh-2.jpeg", "contoh-3.jpeg",
+      "contoh-4.jpeg", "contoh-5.jpeg", "contoh-6.jpeg",
+      "contoh-7.jpeg", "contoh-8.jpeg", "contoh-9.jpeg",
+      "contoh-10.jpeg", "contoh-11.jpeg"
     ],
     packages: [
       {
         name: "STUDIO 1",
         price: "Foto contoh-1 s/d contoh-3",
-        image: "images/contoh-1.jpeg",
+        image: "contoh-1.jpeg",
         features: ["Koleksi: contoh-1, contoh-2, contoh-3", "Klik foto di bawah untuk preview penuh"]
       },
       {
         name: "STUDIO 2",
         price: "Foto contoh-6,7,8,10,11",
-        image: "images/contoh-6.jpeg",
+        image: "contoh-6.jpeg",
         features: ["Koleksi: contoh-6 s/d contoh-11", "Klik foto di bawah untuk preview penuh"]
       },
       {
         name: "STUDIO 3",
         price: "Foto contoh-4, contoh-5, contoh-9",
-        image: "images/contoh-4.jpeg",
+        image: "contoh-4.jpeg",
         features: ["Koleksi: contoh-4, contoh-5, contoh-9", "Klik foto di bawah untuk preview penuh"]
       }
     ]
@@ -551,137 +551,137 @@ document.getElementById('waBookingForm').addEventListener('submit', function (e)
 // === DATA & FUNGSI GALLERY PORTOFOLIO (LENGKAP 119 FOTO) ===
 const galleryPhotos = [
   // 1. LAMARAN (File: katalog2-1 s/d katalog2-10)
-  { src: "images/katalog2-1.jpeg", category: "lamaran", label: "Lamaran", title: "Lamaran — Amostudio (1)" },
-  { src: "images/katalog2-2.jpeg", category: "lamaran", label: "Lamaran", title: "Lamaran — Amostudio (2)" },
-  { src: "images/katalog2-3.jpeg", category: "lamaran", label: "Lamaran", title: "Lamaran — Amostudio (3)" },
-  { src: "images/katalog2-4.jpeg", category: "lamaran", label: "Lamaran", title: "Lamaran — Amostudio (4)" },
-  { src: "images/katalog2-5.jpeg", category: "lamaran", label: "Lamaran", title: "Lamaran — Amostudio (5)" },
-  { src: "images/katalog2-6.webp", category: "lamaran", label: "Lamaran", title: "Lamaran — Amostudio (6)" },
-  { src: "images/katalog2-7.webp", category: "lamaran", label: "Lamaran", title: "Lamaran — Amostudio (7)" },
-  { src: "images/katalog2-8.png", category: "lamaran", label: "Lamaran", title: "Lamaran — Amostudio (8)" },
-  { src: "images/katalog2-9.png", category: "lamaran", label: "Lamaran", title: "Lamaran — Amostudio (9)" },
-  { src: "images/katalog2-10.jpeg", category: "lamaran", label: "Lamaran", title: "Lamaran — Amostudio (10)" },
+  { src: "katalog2-1.jpeg", category: "lamaran", label: "Lamaran", title: "Lamaran — Amostudio (1)" },
+  { src: "katalog2-2.jpeg", category: "lamaran", label: "Lamaran", title: "Lamaran — Amostudio (2)" },
+  { src: "katalog2-3.jpeg", category: "lamaran", label: "Lamaran", title: "Lamaran — Amostudio (3)" },
+  { src: "katalog2-4.jpeg", category: "lamaran", label: "Lamaran", title: "Lamaran — Amostudio (4)" },
+  { src: "katalog2-5.jpeg", category: "lamaran", label: "Lamaran", title: "Lamaran — Amostudio (5)" },
+  { src: "katalog2-6.webp", category: "lamaran", label: "Lamaran", title: "Lamaran — Amostudio (6)" },
+  { src: "katalog2-7.webp", category: "lamaran", label: "Lamaran", title: "Lamaran — Amostudio (7)" },
+  { src: "katalog2-8.png", category: "lamaran", label: "Lamaran", title: "Lamaran — Amostudio (8)" },
+  { src: "katalog2-9.png", category: "lamaran", label: "Lamaran", title: "Lamaran — Amostudio (9)" },
+  { src: "katalog2-10.jpeg", category: "lamaran", label: "Lamaran", title: "Lamaran — Amostudio (10)" },
 
   // 2. PREWEDDING INDOOR (File: prein-1 s/d prein-10)
-  { src: "images/prein-1.jpg", category: "prein", label: "Prewedding Indoor", title: "Prewedding Indoor (1)" },
-  { src: "images/prein-2.jpg", category: "prein", label: "Prewedding Indoor", title: "Prewedding Indoor (2)" },
-  { src: "images/prein-3.jpg", category: "prein", label: "Prewedding Indoor", title: "Prewedding Indoor (3)" },
-  { src: "images/prein-4.jpeg", category: "prein", label: "Prewedding Indoor", title: "Prewedding Indoor (4)" },
-  { src: "images/prein-5.jpeg", category: "prein", label: "Prewedding Indoor", title: "Prewedding Indoor (5)" },
-  { src: "images/prein-6.jpeg", category: "prein", label: "Prewedding Indoor", title: "Prewedding Indoor (6)" },
-  { src: "images/prein-7.jpeg", category: "prein", label: "Prewedding Indoor", title: "Prewedding Indoor (7)" },
-  { src: "images/prein-8.jpeg", category: "prein", label: "Prewedding Indoor", title: "Prewedding Indoor (8)" },
-  { src: "images/prein-9.jpeg", category: "prein", label: "Prewedding Indoor", title: "Prewedding Indoor (9)" },
-  { src: "images/prein-10.jpeg", category: "prein", label: "Prewedding Indoor", title: "Prewedding Indoor (10)" },
+  { src: "prein-1.jpg", category: "prein", label: "Prewedding Indoor", title: "Prewedding Indoor (1)" },
+  { src: "prein-2.jpg", category: "prein", label: "Prewedding Indoor", title: "Prewedding Indoor (2)" },
+  { src: "prein-3.jpg", category: "prein", label: "Prewedding Indoor", title: "Prewedding Indoor (3)" },
+  { src: "prein-4.jpeg", category: "prein", label: "Prewedding Indoor", title: "Prewedding Indoor (4)" },
+  { src: "prein-5.jpeg", category: "prein", label: "Prewedding Indoor", title: "Prewedding Indoor (5)" },
+  { src: "prein-6.jpeg", category: "prein", label: "Prewedding Indoor", title: "Prewedding Indoor (6)" },
+  { src: "prein-7.jpeg", category: "prein", label: "Prewedding Indoor", title: "Prewedding Indoor (7)" },
+  { src: "prein-8.jpeg", category: "prein", label: "Prewedding Indoor", title: "Prewedding Indoor (8)" },
+  { src: "prein-9.jpeg", category: "prein", label: "Prewedding Indoor", title: "Prewedding Indoor (9)" },
+  { src: "prein-10.jpeg", category: "prein", label: "Prewedding Indoor", title: "Prewedding Indoor (10)" },
 
   // 3. PREWEDDING OUTDOOR (File: preout-1 s/d preout-10)
-  { src: "images/preout-1.jpeg", category: "preout", label: "Prewedding Outdoor", title: "Prewedding Outdoor (1)" },
-  { src: "images/preout-2.jpeg", category: "preout", label: "Prewedding Outdoor", title: "Prewedding Outdoor (2)" },
-  { src: "images/preout-3.jpeg", category: "preout", label: "Prewedding Outdoor", title: "Prewedding Outdoor (3)" },
-  { src: "images/preout-4.jpeg", category: "preout", label: "Prewedding Outdoor", title: "Prewedding Outdoor (4)" },
-  { src: "images/preout-5.jpeg", category: "preout", label: "Prewedding Outdoor", title: "Prewedding Outdoor (5)" },
-  { src: "images/preout-6.jpeg", category: "preout", label: "Prewedding Outdoor", title: "Prewedding Outdoor (6)" },
-  { src: "images/preout-7.jpeg", category: "preout", label: "Prewedding Outdoor", title: "Prewedding Outdoor (7)" },
-  { src: "images/preout-8.jpeg", category: "preout", label: "Prewedding Outdoor", title: "Prewedding Outdoor (8)" },
-  { src: "images/preout-9.jpeg", category: "preout", label: "Prewedding Outdoor", title: "Prewedding Outdoor (9)" },
-  { src: "images/preout-10.jpeg", category: "preout", label: "Prewedding Outdoor", title: "Prewedding Outdoor (10)" },
+  { src: "preout-1.jpeg", category: "preout", label: "Prewedding Outdoor", title: "Prewedding Outdoor (1)" },
+  { src: "preout-2.jpeg", category: "preout", label: "Prewedding Outdoor", title: "Prewedding Outdoor (2)" },
+  { src: "preout-3.jpeg", category: "preout", label: "Prewedding Outdoor", title: "Prewedding Outdoor (3)" },
+  { src: "preout-4.jpeg", category: "preout", label: "Prewedding Outdoor", title: "Prewedding Outdoor (4)" },
+  { src: "preout-5.jpeg", category: "preout", label: "Prewedding Outdoor", title: "Prewedding Outdoor (5)" },
+  { src: "preout-6.jpeg", category: "preout", label: "Prewedding Outdoor", title: "Prewedding Outdoor (6)" },
+  { src: "preout-7.jpeg", category: "preout", label: "Prewedding Outdoor", title: "Prewedding Outdoor (7)" },
+  { src: "preout-8.jpeg", category: "preout", label: "Prewedding Outdoor", title: "Prewedding Outdoor (8)" },
+  { src: "preout-9.jpeg", category: "preout", label: "Prewedding Outdoor", title: "Prewedding Outdoor (9)" },
+  { src: "preout-10.jpeg", category: "preout", label: "Prewedding Outdoor", title: "Prewedding Outdoor (10)" },
 
   // 4. WISUDA INDOOR (File: wisin-1 s/d wisin-10)
-  { src: "images/wisin-1.jpeg", category: "wisin", label: "Wisuda Indoor", title: "Wisuda Indoor Studio (1)" },
-  { src: "images/wisin-2.jpeg", category: "wisin", label: "Wisuda Indoor", title: "Wisuda Indoor Studio (2)" },
-  { src: "images/wisin-3.jpeg", category: "wisin", label: "Wisuda Indoor", title: "Wisuda Indoor Studio (3)" },
-  { src: "images/wisin-4.jpeg", category: "wisin", label: "Wisuda Indoor", title: "Wisuda Indoor Studio (4)" },
-  { src: "images/wisin-5.jpeg", category: "wisin", label: "Wisuda Indoor", title: "Wisuda Indoor Studio (5)" },
-  { src: "images/wisin-6.jpg", category: "wisin", label: "Wisuda Indoor", title: "Wisuda Indoor Studio (6)" },
-  { src: "images/wisin-7.jpg", category: "wisin", label: "Wisuda Indoor", title: "Wisuda Indoor Studio (7)" },
-  { src: "images/wisin-8.jpg", category: "wisin", label: "Wisuda Indoor", title: "Wisuda Indoor Studio (8)" },
-  { src: "images/wisin-9.jpg", category: "wisin", label: "Wisuda Indoor", title: "Wisuda Indoor Studio (9)" },
-  { src: "images/wisin-10.jpg", category: "wisin", label: "Wisuda Indoor", title: "Wisuda Indoor Studio (10)" },
+  { src: "wisin-1.jpeg", category: "wisin", label: "Wisuda Indoor", title: "Wisuda Indoor Studio (1)" },
+  { src: "wisin-2.jpeg", category: "wisin", label: "Wisuda Indoor", title: "Wisuda Indoor Studio (2)" },
+  { src: "wisin-3.jpeg", category: "wisin", label: "Wisuda Indoor", title: "Wisuda Indoor Studio (3)" },
+  { src: "wisin-4.jpeg", category: "wisin", label: "Wisuda Indoor", title: "Wisuda Indoor Studio (4)" },
+  { src: "wisin-5.jpeg", category: "wisin", label: "Wisuda Indoor", title: "Wisuda Indoor Studio (5)" },
+  { src: "wisin-6.jpg", category: "wisin", label: "Wisuda Indoor", title: "Wisuda Indoor Studio (6)" },
+  { src: "wisin-7.jpg", category: "wisin", label: "Wisuda Indoor", title: "Wisuda Indoor Studio (7)" },
+  { src: "wisin-8.jpg", category: "wisin", label: "Wisuda Indoor", title: "Wisuda Indoor Studio (8)" },
+  { src: "wisin-9.jpg", category: "wisin", label: "Wisuda Indoor", title: "Wisuda Indoor Studio (9)" },
+  { src: "wisin-10.jpg", category: "wisin", label: "Wisuda Indoor", title: "Wisuda Indoor Studio (10)" },
 
   // 5. WISUDA OUTDOOR (File: wisuda-1 s/d wisuda-10)
-  { src: "images/wisuda-1.jpeg", category: "wisuda", label: "Wisuda Outdoor", title: "Wisuda Outdoor Session (1)" },
-  { src: "images/wisuda-2.jpeg", category: "wisuda", label: "Wisuda Outdoor", title: "Wisuda Outdoor Session (2)" },
-  { src: "images/wisuda-3.jpeg", category: "wisuda", label: "Wisuda Outdoor", title: "Wisuda Outdoor Session (3)" },
-  { src: "images/wisuda-4.jpeg", category: "wisuda", label: "Wisuda Outdoor", title: "Wisuda Outdoor Session (4)" },
-  { src: "images/wisuda-5.jpeg", category: "wisuda", label: "Wisuda Outdoor", title: "Wisuda Outdoor Session (5)" },
-  { src: "images/wisuda-6.jpeg", category: "wisuda", label: "Wisuda Outdoor", title: "Wisuda Outdoor Session (6)" },
-  { src: "images/wisuda-7.jpeg", category: "wisuda", label: "Wisuda Outdoor", title: "Wisuda Outdoor Session (7)" },
-  { src: "images/wisuda-8.jpeg", category: "wisuda", label: "Wisuda Outdoor", title: "Wisuda Outdoor Session (8)" },
-  { src: "images/wisuda-9.jpeg", category: "wisuda", label: "Wisuda Outdoor", title: "Wisuda Outdoor Session (9)" },
-  { src: "images/wisuda-10.jpeg", category: "wisuda", label: "Wisuda Outdoor", title: "Wisuda Outdoor Session (10)" },
+  { src: "wisuda-1.jpeg", category: "wisuda", label: "Wisuda Outdoor", title: "Wisuda Outdoor Session (1)" },
+  { src: "wisuda-2.jpeg", category: "wisuda", label: "Wisuda Outdoor", title: "Wisuda Outdoor Session (2)" },
+  { src: "wisuda-3.jpeg", category: "wisuda", label: "Wisuda Outdoor", title: "Wisuda Outdoor Session (3)" },
+  { src: "wisuda-4.jpeg", category: "wisuda", label: "Wisuda Outdoor", title: "Wisuda Outdoor Session (4)" },
+  { src: "wisuda-5.jpeg", category: "wisuda", label: "Wisuda Outdoor", title: "Wisuda Outdoor Session (5)" },
+  { src: "wisuda-6.jpeg", category: "wisuda", label: "Wisuda Outdoor", title: "Wisuda Outdoor Session (6)" },
+  { src: "wisuda-7.jpeg", category: "wisuda", label: "Wisuda Outdoor", title: "Wisuda Outdoor Session (7)" },
+  { src: "wisuda-8.jpeg", category: "wisuda", label: "Wisuda Outdoor", title: "Wisuda Outdoor Session (8)" },
+  { src: "wisuda-9.jpeg", category: "wisuda", label: "Wisuda Outdoor", title: "Wisuda Outdoor Session (9)" },
+  { src: "wisuda-10.jpeg", category: "wisuda", label: "Wisuda Outdoor", title: "Wisuda Outdoor Session (10)" },
 
   // 6. COUPLE (File: couple-1 s/d couple-5)
-  { src: "images/couple-1.jpeg", category: "couple", label: "Couple", title: "Couple Session (1)" },
-  { src: "images/couple-2.jpg", category: "couple", label: "Couple", title: "Couple Session (2)" },
-  { src: "images/couple-3.jpg", category: "couple", label: "Couple", title: "Couple Session (3)" },
-  { src: "images/couple-4.jpg", category: "couple", label: "Couple", title: "Couple Session (4)" },
-  { src: "images/couple-5.jpeg", category: "couple", label: "Couple", title: "Couple Session (5)" },
+  { src: "couple-1.jpeg", category: "couple", label: "Couple", title: "Couple Session (1)" },
+  { src: "couple-2.jpg", category: "couple", label: "Couple", title: "Couple Session (2)" },
+  { src: "couple-3.jpg", category: "couple", label: "Couple", title: "Couple Session (3)" },
+  { src: "couple-4.jpg", category: "couple", label: "Couple", title: "Couple Session (4)" },
+  { src: "couple-5.jpeg", category: "couple", label: "Couple", title: "Couple Session (5)" },
 
   // 7. KELUARGA (File: keluarga-1 s/d keluarga-10)
-  { src: "images/keluarga-1.jpg", category: "keluarga", label: "Keluarga", title: "Family Portrait (1)" },
-  { src: "images/keluarga-2.jpg", category: "keluarga", label: "Keluarga", title: "Family Portrait (2)" },
-  { src: "images/keluarga-3.jpg", category: "keluarga", label: "Keluarga", title: "Family Portrait (3)" },
-  { src: "images/keluarga-4.jpg", category: "keluarga", label: "Keluarga", title: "Family Portrait (4)" },
-  { src: "images/keluarga-5.jpg", category: "keluarga", label: "Keluarga", title: "Family Portrait (5)" },
-  { src: "images/keluarga-6.jpg", category: "keluarga", label: "Keluarga", title: "Family Portrait (6)" },
-  { src: "images/keluarga-7.jpg", category: "keluarga", label: "Keluarga", title: "Family Portrait (7)" },
-  { src: "images/keluarga-8.jpg", category: "keluarga", label: "Keluarga", title: "Family Portrait (8)" },
-  { src: "images/keluarga-9.jpg", category: "keluarga", label: "Keluarga", title: "Family Portrait (9)" },
-  { src: "images/keluarga-10.jpg", category: "keluarga", label: "Keluarga", title: "Family Portrait (10)" },
+  { src: "keluarga-1.jpg", category: "keluarga", label: "Keluarga", title: "Family Portrait (1)" },
+  { src: "keluarga-2.jpg", category: "keluarga", label: "Keluarga", title: "Family Portrait (2)" },
+  { src: "keluarga-3.jpg", category: "keluarga", label: "Keluarga", title: "Family Portrait (3)" },
+  { src: "keluarga-4.jpg", category: "keluarga", label: "Keluarga", title: "Family Portrait (4)" },
+  { src: "keluarga-5.jpg", category: "keluarga", label: "Keluarga", title: "Family Portrait (5)" },
+  { src: "keluarga-6.jpg", category: "keluarga", label: "Keluarga", title: "Family Portrait (6)" },
+  { src: "keluarga-7.jpg", category: "keluarga", label: "Keluarga", title: "Family Portrait (7)" },
+  { src: "keluarga-8.jpg", category: "keluarga", label: "Keluarga", title: "Family Portrait (8)" },
+  { src: "keluarga-9.jpg", category: "keluarga", label: "Keluarga", title: "Family Portrait (9)" },
+  { src: "keluarga-10.jpg", category: "keluarga", label: "Keluarga", title: "Family Portrait (10)" },
 
   // 8. GRUP (File: g-1 s/d g-8)
-  { src: "images/g-1.jpg", category: "grup", label: "Grup", title: "Group Studio Session (1)" },
-  { src: "images/g-2.jpg", category: "grup", label: "Grup", title: "Group Studio Session (2)" },
-  { src: "images/g-3.jpg", category: "grup", label: "Grup", title: "Group Studio Session (3)" },
-  { src: "images/g-4.jpg", category: "grup", label: "Grup", title: "Group Studio Session (4)" },
-  { src: "images/g-5.jpg", category: "grup", label: "Grup", title: "Group Studio Session (5)" },
-  { src: "images/g-6.jpg", category: "grup", label: "Grup", title: "Group Studio Session (6)" },
-  { src: "images/g-7.jpeg", category: "grup", label: "Grup", title: "Group Studio Session (7)" },
-  { src: "images/g-8.jpeg", category: "grup", label: "Grup", title: "Group Studio Session (8)" },
+  { src: "g-1.jpg", category: "grup", label: "Grup", title: "Group Studio Session (1)" },
+  { src: "g-2.jpg", category: "grup", label: "Grup", title: "Group Studio Session (2)" },
+  { src: "g-3.jpg", category: "grup", label: "Grup", title: "Group Studio Session (3)" },
+  { src: "g-4.jpg", category: "grup", label: "Grup", title: "Group Studio Session (4)" },
+  { src: "g-5.jpg", category: "grup", label: "Grup", title: "Group Studio Session (5)" },
+  { src: "g-6.jpg", category: "grup", label: "Grup", title: "Group Studio Session (6)" },
+  { src: "g-7.jpeg", category: "grup", label: "Grup", title: "Group Studio Session (7)" },
+  { src: "g-8.jpeg", category: "grup", label: "Grup", title: "Group Studio Session (8)" },
 
   // 9. MODEL (File: model-1 s/d model-10)
-  { src: "images/model-1.jpeg", category: "model", label: "Model", title: "Model & Personal Shoot (1)" },
-  { src: "images/model-2.jpeg", category: "model", label: "Model", title: "Model & Personal Shoot (2)" },
-  { src: "images/model-3.jpeg", category: "model", label: "Model", title: "Model & Personal Shoot (3)" },
-  { src: "images/model-4.jpeg", category: "model", label: "Model", title: "Model & Personal Shoot (4)" },
-  { src: "images/model-5.jpeg", category: "model", label: "Model", title: "Model & Personal Shoot (5)" },
-  { src: "images/model-6.jpeg", category: "model", label: "Model", title: "Model & Personal Shoot (6)" },
-  { src: "images/model-7.jpeg", category: "model", label: "Model", title: "Model & Personal Shoot (7)" },
-  { src: "images/model-8.jpeg", category: "model", label: "Model", title: "Model & Personal Shoot (8)" },
-  { src: "images/model-9.jpeg", category: "model", label: "Model", title: "Model & Personal Shoot (9)" },
-  { src: "images/model-10.jpeg", category: "model", label: "Model", title: "Model & Personal Shoot (10)" },
+  { src: "model-1.jpeg", category: "model", label: "Model", title: "Model & Personal Shoot (1)" },
+  { src: "model-2.jpeg", category: "model", label: "Model", title: "Model & Personal Shoot (2)" },
+  { src: "model-3.jpeg", category: "model", label: "Model", title: "Model & Personal Shoot (3)" },
+  { src: "model-4.jpeg", category: "model", label: "Model", title: "Model & Personal Shoot (4)" },
+  { src: "model-5.jpeg", category: "model", label: "Model", title: "Model & Personal Shoot (5)" },
+  { src: "model-6.jpeg", category: "model", label: "Model", title: "Model & Personal Shoot (6)" },
+  { src: "model-7.jpeg", category: "model", label: "Model", title: "Model & Personal Shoot (7)" },
+  { src: "model-8.jpeg", category: "model", label: "Model", title: "Model & Personal Shoot (8)" },
+  { src: "model-9.jpeg", category: "model", label: "Model", title: "Model & Personal Shoot (9)" },
+  { src: "model-10.jpeg", category: "model", label: "Model", title: "Model & Personal Shoot (10)" },
 
   // 10. MATERNITY (File: maternity-1 s/d maternity-10)
-  { src: "images/maternity-1.jpeg", category: "maternity", label: "Maternity", title: "Maternity Studio (1)" },
-  { src: "images/maternity-2.jpeg", category: "maternity", label: "Maternity", title: "Maternity Studio (2)" },
-  { src: "images/maternity-3.jpeg", category: "maternity", label: "Maternity", title: "Maternity Studio (3)" },
-  { src: "images/maternity-4.jpeg", category: "maternity", label: "Maternity", title: "Maternity Studio (4)" },
-  { src: "images/maternity-5.jpeg", category: "maternity", label: "Maternity", title: "Maternity Studio (5)" },
-  { src: "images/maternity-6.jpeg", category: "maternity", label: "Maternity", title: "Maternity Studio (6)" },
-  { src: "images/maternity-7.jpg", category: "maternity", label: "Maternity", title: "Maternity Studio (7)" },
-  { src: "images/maternity-8.jpg", category: "maternity", label: "Maternity", title: "Maternity Studio (8)" },
-  { src: "images/maternity-9.jpg", category: "maternity", label: "Maternity", title: "Maternity Studio (9)" },
-  { src: "images/maternity-10.jpeg", category: "maternity", label: "Maternity", title: "Maternity Studio (10)" },
+  { src: "maternity-1.jpeg", category: "maternity", label: "Maternity", title: "Maternity Studio (1)" },
+  { src: "maternity-2.jpeg", category: "maternity", label: "Maternity", title: "Maternity Studio (2)" },
+  { src: "maternity-3.jpeg", category: "maternity", label: "Maternity", title: "Maternity Studio (3)" },
+  { src: "maternity-4.jpeg", category: "maternity", label: "Maternity", title: "Maternity Studio (4)" },
+  { src: "maternity-5.jpeg", category: "maternity", label: "Maternity", title: "Maternity Studio (5)" },
+  { src: "maternity-6.jpeg", category: "maternity", label: "Maternity", title: "Maternity Studio (6)" },
+  { src: "maternity-7.jpg", category: "maternity", label: "Maternity", title: "Maternity Studio (7)" },
+  { src: "maternity-8.jpg", category: "maternity", label: "Maternity", title: "Maternity Studio (8)" },
+  { src: "maternity-9.jpg", category: "maternity", label: "Maternity", title: "Maternity Studio (9)" },
+  { src: "maternity-10.jpeg", category: "maternity", label: "Maternity", title: "Maternity Studio (10)" },
 
   // 11. ULANG TAHUN (File: ultah-1 s/d ultah-10)
-  { src: "images/ultah-1.jpeg", category: "ultah", label: "Ulang Tahun", title: "Ulang Tahun Studio (1)" },
-  { src: "images/ultah-2.jpeg", category: "ultah", label: "Ulang Tahun", title: "Ulang Tahun Studio (2)" },
-  { src: "images/ultah-3.jpeg", category: "ultah", label: "Ulang Tahun", title: "Ulang Tahun Studio (3)" },
-  { src: "images/ultah-4.jpeg", category: "ultah", label: "Ulang Tahun", title: "Ulang Tahun Studio (4)" },
-  { src: "images/ultah-5.jpeg", category: "ultah", label: "Ulang Tahun", title: "Ulang Tahun Studio (5)" },
-  { src: "images/ultah-6.jpeg", category: "ultah", label: "Ulang Tahun", title: "Ulang Tahun Studio (6)" },
-  { src: "images/ultah-7.jpeg", category: "ultah", label: "Ulang Tahun", title: "Ulang Tahun Studio (7)" },
-  { src: "images/ultah-8.jpeg", category: "ultah", label: "Ulang Tahun", title: "Ulang Tahun Studio (8)" },
-  { src: "images/ultah-9.jpeg", category: "ultah", label: "Ulang Tahun", title: "Ulang Tahun Studio (9)" },
-  { src: "images/ultah-10.jpeg", category: "ultah", label: "Ulang Tahun", title: "Ulang Tahun Studio (10)" },
+  { src: "ultah-1.jpeg", category: "ultah", label: "Ulang Tahun", title: "Ulang Tahun Studio (1)" },
+  { src: "ultah-2.jpeg", category: "ultah", label: "Ulang Tahun", title: "Ulang Tahun Studio (2)" },
+  { src: "ultah-3.jpeg", category: "ultah", label: "Ulang Tahun", title: "Ulang Tahun Studio (3)" },
+  { src: "ultah-4.jpeg", category: "ultah", label: "Ulang Tahun", title: "Ulang Tahun Studio (4)" },
+  { src: "ultah-5.jpeg", category: "ultah", label: "Ulang Tahun", title: "Ulang Tahun Studio (5)" },
+  { src: "ultah-6.jpeg", category: "ultah", label: "Ulang Tahun", title: "Ulang Tahun Studio (6)" },
+  { src: "ultah-7.jpeg", category: "ultah", label: "Ulang Tahun", title: "Ulang Tahun Studio (7)" },
+  { src: "ultah-8.jpeg", category: "ultah", label: "Ulang Tahun", title: "Ulang Tahun Studio (8)" },
+  { src: "ultah-9.jpeg", category: "ultah", label: "Ulang Tahun", title: "Ulang Tahun Studio (9)" },
+  { src: "ultah-10.jpeg", category: "ultah", label: "Ulang Tahun", title: "Ulang Tahun Studio (10)" },
 
   // 12. DOKUMENTASI (File: dokumentasi-1 s/d dokumentasi-6)
-  { src: "images/dokumentasi-1.jpg", category: "dokumentasi", label: "Dokumentasi", title: "Dokumentasi Acara (1)" },
-  { src: "images/dokumentasi-2.jpg", category: "dokumentasi", label: "Dokumentasi", title: "Dokumentasi Acara (2)" },
-  { src: "images/dokumentasi-3.jpg", category: "dokumentasi", label: "Dokumentasi", title: "Dokumentasi Acara (3)" },
-  { src: "images/dokumentasi-4.jpg", category: "dokumentasi", label: "Dokumentasi", title: "Dokumentasi Acara (4)" },
-  { src: "images/dokumentasi-5.jpg", category: "dokumentasi", label: "Dokumentasi", title: "Dokumentasi Acara (5)" },
-  { src: "images/dokumentasi-6.jpg", category: "dokumentasi", label: "Dokumentasi", title: "Dokumentasi Acara (6)" }
+  { src: "dokumentasi-1.jpg", category: "dokumentasi", label: "Dokumentasi", title: "Dokumentasi Acara (1)" },
+  { src: "dokumentasi-2.jpg", category: "dokumentasi", label: "Dokumentasi", title: "Dokumentasi Acara (2)" },
+  { src: "dokumentasi-3.jpg", category: "dokumentasi", label: "Dokumentasi", title: "Dokumentasi Acara (3)" },
+  { src: "dokumentasi-4.jpg", category: "dokumentasi", label: "Dokumentasi", title: "Dokumentasi Acara (4)" },
+  { src: "dokumentasi-5.jpg", category: "dokumentasi", label: "Dokumentasi", title: "Dokumentasi Acara (5)" },
+  { src: "dokumentasi-6.jpg", category: "dokumentasi", label: "Dokumentasi", title: "Dokumentasi Acara (6)" }
 ];
 
 const portfolioGridEl = document.getElementById("portfolioGrid");
